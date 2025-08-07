@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Redireccionando...</title>
+  <script>
+    window.onload = function () {
+      var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        window.location.href = "https://apps.apple.com/mx/app/lobo-up/id1576249867";
+      } else if (/android/i.test(userAgent)) {
+        window.location.href = "https://play.google.com/store/apps/details?id=com.loboapp";
+      } else {
+        window.location.href = "https://portal.uad.mx"; // Web u otra página por defecto
+      }
+    };
+  </script>
+</head>
+<body>
+  <p>Redireccionando según tu dispositivo...</p>
+</body>
+</html>
